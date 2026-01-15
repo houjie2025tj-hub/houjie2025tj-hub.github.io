@@ -1,1 +1,205 @@
-<h1>欢迎来到   的世界<\h1>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>杨志坤 | 物联网集成与网络安全专家</title>
+    <style>
+        :root {
+            --primary-color: #2563eb; /* 主色调 */
+            --secondary-color: #0f172a; /* 背景/文字色 */
+            --accent-color: #10b981; /* 点缀色 */
+            --light-bg: #f8fafc; /* 浅色背景 */
+            --text-light: #64748b; /* 浅色文字 */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            color: var(--secondary-color);
+            background-color: white;
+        }
+
+        /* 导航栏 */
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .nav-links a {
+            margin-left: 2rem;
+            text-decoration: none;
+            color: var(--secondary-color);
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* 主要区域 */
+        section {
+            padding: 5rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        #hero {
+            text-align: center;
+            padding-top: 8rem;
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            margin-top: 60px;
+            border-radius: 0 0 20px 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        /* 服务网格 */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* 页脚 */
+        footer {
+            background: var(--secondary-color);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .subtitle { font-size: 1.2rem; }
+            .nav-links a { margin-left: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header role="banner">
+        <nav aria-label="主导航">
+            <div class="logo">坤同工作室</div> <!-- 可替换为你选定的名称 -->
+            <div class="nav-links">
+                <a href="#about">关于我</a>
+                <a href="#services">服务领域</a>
+                <a href="#teaching">教学资源</a>
+                <a href="#contact">联系我</a>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main">
+        <section id="hero" aria-labelledby="hero-title">
+            <h1 id="hero-title">杨志坤</h1>
+            <p class="subtitle">物联网集成 | 网络安全服务 | 高校专业教学</p>
+            <p>致力于打造安全、智能、互联的数字未来</p>
+            <a href="#contact" class="btn">与我联系</a>
+        </section>
+
+        <section id="about" aria-labelledby="about-title">
+            <h2 id="about-title">关于我</h2>
+            <p>专注于物联网系统集成、网络安全解决方案的提供，并在高校从事相关领域的专业教学。我的工作室旨在整合实践与理论，为企业和学生提供前沿的技术服务与知识传播。</p>
+        </section>
+
+        <section id="services" aria-labelledby="services-title">
+            <h2 id="services-title">服务与专业领域</h2>
+            <div class="services-grid">
+                <article class="service-card">
+                    <h3>物联网系统集成</h3>
+                    <p>提供定制化的物联网解决方案，包括硬件选型、协议对接、云平台集成与数据分析。</p>
+                </article>
+                <article class="service-card">
+                    <h3>网络安全评估与服务</h3>
+                    <p>为企业提供漏洞评估、渗透测试、安全防护体系建设等服务，保障信息系统安全。</p>
+                </article>
+                <article class="service-card">
+                    <h3>专业教学与培训</h3>
+                    <p>分享高校教学资源、行业技术文章、培训课程，推动物联网与网络安全领域的知识普及。</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="teaching" aria-labelledby="teaching-title">
+            <h2 id="teaching-title">教学资源与文章</h2>
+            <p>（此处未来可动态添加你的技术博客、教学课件、项目案例等资源列表）</p>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">联系与合作</h2>
+            <p>欢迎通过以下方式与我交流：</p>
+            <p>邮箱：yzk2021@126.com </p>
+            <p>GitHub：<a href="https://github.com/yourusername">你的GitHub主页</a> <!-- 请替换 --></p>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 坤同工作室. 保留所有权利。</p>
+    </footer>
+</body>
+</html>
